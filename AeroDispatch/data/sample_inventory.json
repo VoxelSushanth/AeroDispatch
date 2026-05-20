@@ -1,0 +1,143 @@
+{
+  "stores": [
+    {
+      "store_id": "STORE_001",
+      "name": "Zepto Express - Koramangala",
+      "location": {
+        "lat": 12.9352,
+        "lng": 77.6245
+      },
+      "inventory": [
+        {
+          "sku": "APPLE_001",
+          "name": "Fresh Apples - 1kg",
+          "category": "fruits",
+          "price": 180.00,
+          "stock": 45,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "BANANA_001",
+          "name": "Premium Bananas - 1 dozen",
+          "category": "fruits",
+          "price": 60.00,
+          "stock": 120,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "MILK_001",
+          "name": "Amul Full Cream Milk - 1L",
+          "category": "dairy",
+          "price": 65.00,
+          "stock": 200,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "BREAD_001",
+          "name": "Harvest Gold White Bread",
+          "category": "bakery",
+          "price": 40.00,
+          "stock": 80,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "EGGS_001",
+          "name": "Farm Fresh Eggs - 6 pack",
+          "category": "dairy",
+          "price": 42.00,
+          "stock": 150,
+          "last_updated": "2024-01-15T10:30:00Z"
+        }
+      ]
+    },
+    {
+      "store_id": "STORE_002",
+      "name": "Zepto Express - Indiranagar",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.6412
+      },
+      "inventory": [
+        {
+          "sku": "APPLE_001",
+          "name": "Fresh Apples - 1kg",
+          "category": "fruits",
+          "price": 180.00,
+          "stock": 30,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "BANANA_001",
+          "name": "Premium Bananas - 1 dozen",
+          "category": "fruits",
+          "price": 60.00,
+          "stock": 90,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "MILK_001",
+          "name": "Amul Full Cream Milk - 1L",
+          "category": "dairy",
+          "price": 65.00,
+          "stock": 180,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "COKE_001",
+          "name": "Coca Cola - 750ml",
+          "category": "beverages",
+          "price": 40.00,
+          "stock": 250,
+          "last_updated": "2024-01-15T10:30:00Z"
+        },
+        {
+          "sku": "CHIPS_001",
+          "name": "Lays Classic Chips",
+          "category": "snacks",
+          "price": 20.00,
+          "stock": 300,
+          "last_updated": "2024-01-15T10:30:00Z"
+        }
+      ]
+    }
+  ],
+  "substitution_rules": [
+    {
+      "original_sku": "APPLE_001",
+      "substitutes": ["APPLE_002", "ORANGE_001"],
+      "priority": 1
+    },
+    {
+      "original_sku": "MILK_001",
+      "substitutes": ["MILK_002", "ALMOND_MILK_001"],
+      "priority": 1
+    },
+    {
+      "original_sku": "BREAD_001",
+      "substitutes": ["BREAD_002", "BROWN_BREAD_001"],
+      "priority": 1
+    }
+  ],
+  "customer_tiers": {
+    "platinum": {
+      "min_ltv": 50000,
+      "refund_limit": 500,
+      "auto_approve": true
+    },
+    "gold": {
+      "min_ltv": 20000,
+      "refund_limit": 300,
+      "auto_approve": true
+    },
+    "silver": {
+      "min_ltv": 5000,
+      "refund_limit": 150,
+      "auto_approve": false
+    },
+    "bronze": {
+      "min_ltv": 0,
+      "refund_limit": 50,
+      "auto_approve": false
+    }
+  }
+}
